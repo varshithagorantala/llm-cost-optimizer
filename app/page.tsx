@@ -1,4 +1,4 @@
-import Link from "next/link";
+`import Link from "next/link";
 
 export default function Home() {
   return (
@@ -36,14 +36,14 @@ export default function Home() {
           </p>
 
           <a
-            href="#how-it-works"
-            className="mt-9 inline-flex items-center rounded-xl bg-cyan-400 px-6 py-3.5 font-semibold text-slate-950 transition hover:bg-cyan-300"
-          >
-            Analyze My AI Costs
-            <span className="ml-2" aria-hidden="true">
-              →
-            </span>
-          </a>
+  href="/analyze"
+  className="mt-9 inline-flex items-center rounded-xl bg-cyan-400 px-6 py-3.5 font-semibold text-slate-950 transition hover:bg-cyan-300"
+>
+  Analyze My AI Costs
+  <span className="ml-2" aria-hidden="true">
+    →
+  </span>
+</a>
 
           <p className="mt-4 text-sm text-slate-400">
             Transparent estimates. No made-up savings.
@@ -150,4 +150,4 @@ export default function Home() {
       </footer>
     </main>
   );
-}
+}`
